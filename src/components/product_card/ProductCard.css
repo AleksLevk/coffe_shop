@@ -1,0 +1,70 @@
+.productCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 277px;
+    padding: 31px ;
+    text-align: center;
+     border: 1px solid rgba(218, 218, 218, 0.3);
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.productCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+}
+.productCard:hover::before {
+  animation: shine 1.2s forwards;
+}
+
+/* Анимация движения блика */
+@keyframes shine {
+  0% {
+    left: -150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* Подсветка при наведении */
+.productCard:hover {
+  border-color: #00fc3f;
+  box-shadow: 0 0 15px rgba(1, 240, 33, 0.959);
+  transform: scale(1.02);
+}
+
+
+.productCard__title {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.productCard-text__box {
+    display: flex;
+    gap: 0 35px;
+    margin-top: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+.productCard__price {
+    font-size: 32px;
+    font-weight: 500;
+}
+

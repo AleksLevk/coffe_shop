@@ -1,0 +1,61 @@
+.features-container {
+  display: flex;
+  justify-content: space-around;
+  margin-left: 200px;
+  max-width: 50vw;
+  min-height: 25vh;
+  align-items: center;
+  margin-top: 15vh;
+  padding: 40px 60px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+}
+
+/* светящаяся градиентная рамка */
+.features-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 30px;
+  padding: 1px;
+  background: linear-gradient(135deg, #00ffae, #00b3ff, #ff00d4);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.features-container::after {
+  content: "";
+  position: absolute;
+  background-image: url('images/feature_0.png');
+  background-repeat: no-repeat;
+  left: -85px;
+  right: 0;
+  top: -100px;
+  bottom: 0;
+  border-radius: 30px;
+  pointer-events: none;
+}
+
+/* внутренние карточки */
+.feature {
+  text-align: center;
+  color: #fff;
+  width: 200px;
+}
+.feature h3 {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 163.5%;
+  letter-spacing: -2%;
+}
+.feature p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 163%;
+  letter-spacing: -3%;
+  color: #ccc;
+}

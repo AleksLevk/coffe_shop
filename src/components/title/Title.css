@@ -1,0 +1,13 @@
+.title {
+    color: #FFFFFF;
+    font-size: 80px;
+    font-weight: 800;
+    line-height: 109%;
+    letter-spacing: -3%;
+}
+.title_green {
+    background: linear-gradient(90deg, #35C66B 0%, #237249 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

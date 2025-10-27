@@ -1,0 +1,42 @@
+.header-top {
+    display: flex;
+    align-items: center;
+    padding: 48px 0;
+    gap: 0 95px;
+}
+.header-content{
+    width: 30vw;
+    height: 100%;
+    margin-top: 4px;
+    padding: 0;
+}
+.header-text {
+    margin-top: 4vh;
+}
+
+.header-button_box {
+    margin-top: 4vh;
+    display: flex;
+    gap: 0 16px;
+}
+
+.header-count_box {
+    margin-top: 4vh;
+    display: flex;
+    gap: 0 40px;
+    color: #FFFFFF;
+}
+
+.header-count_item{
+    width: 7vw;
+}
+.header-count_number {
+    font-size: 62px;
+    font-weight: 400;
+    line-height: 109%;
+    letter-spacing: -3%;
+}
+.header-count_text__green {
+    color: #35C66B;
+}
+

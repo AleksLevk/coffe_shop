@@ -1,0 +1,37 @@
+.delicious{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    gap: 0 290px;
+}
+
+.delicious-content_right {
+    margin-top: 4vh;
+    max-width: 457px;
+    margin: 0 auto;
+}
+
+.delisious-right__text {
+    margin-top: 5vh;
+    margin-bottom: 6vh;
+}
+
+.delicious-right_img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('images/delicious/right.png');
+    width: 447px;
+    height: 275px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.products-text_block {
+    display: flex;
+    align-items: center;
+    gap: 0 72px;
+    width: 908px;
+}

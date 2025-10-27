@@ -1,0 +1,50 @@
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Убираем оформление ссылок и списков по умолчанию */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* Шрифты и базовые настройки */
+body {
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 163%;
+  letter-spacing: -3%;
+  color: #D9D9D9;
+  background-image: url('images/BG.jpg');
+  background-size:auto;
+  background-repeat: no-repeat;
+  background-position: 50% 0;
+}
+
+
+
+/* Кнопки и инпуты без стандартного стиля */
+button, input, textarea {
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+  outline: none;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
